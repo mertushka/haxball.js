@@ -1,6 +1,6 @@
 {
 	"name": "haxball.js",
-	"version": "5.1.1",
+	"version": "5.1.2",
 	"author": "mertushka",
 	"description": "A powerful library for interacting with the Haxball Headless API",
 	"keywords": [
@@ -66,10 +66,10 @@
 		"pre-commit": "npm run lint && npm run type-check"
 	},
 	"dependencies": {
-		"@webrtc-node/webrtc": "^0.2.5",
+		"@webrtc-node/webrtc": "^0.3.3",
 		"https-proxy-agent": "^9.1.0",
 		"json5": "^2.2.3",
-		"ws": "^8.18.3",
+		"ws": "^8.23.1",
 		"xhr2": "^0.2.1"
 	}
 }
